@@ -1,0 +1,8 @@
+venvapp/
+venv/
+__pycache__/
+*.pyc
+.env
+Uploaded_Resumes/
+*.pdf
+.streamlit/secrets.toml
